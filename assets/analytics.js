@@ -83,7 +83,7 @@
     n.className = 'abta-cookie';
     n.setAttribute('role', 'region');
     n.setAttribute('aria-label', 'Analytics cookies');
-    n.innerHTML = '<p>' + 'We use third-party tools to understand how visitors use the site and to improve its content. '
+    n.innerHTML = '<p>' + 'We use cookies to improve the site and your experience. '
       + '<a href="' + PRIVACY_URL + '">Privacy</a></p>'
       + '<button type="button" class="ok">' + 'Accept' + '</button>'
       + '<button type="button" class="no">' + 'Decline' + '</button>';
