@@ -2,7 +2,7 @@
 (function(){
 var AMI='https://ami.abta.africa';
 /* Menu links: [name, address]. The first four are AMI products. */
-var PRODUCTS=[['AMI News',AMI+'/'],['EQUITIES',AMI+'/equities-sectors.html'],['CRM',AMI+'/crm/crm.html'],['Mailroom',AMI+'/mailroom.html'],['Dealroom',AMI+'/deal-room.html']];
+var PRODUCTS=[['AMI News',AMI+'/'],['EQUITIES',AMI+'/equities.html'],['CRM',AMI+'/crm/crm.html'],['Mailroom',AMI+'/mailroom.html'],['Dealroom',AMI+'/deal-room.html']];
 var ABTA=[['Membership','/membership'],['Events','/upcoming-events'],['About','/about-us']];
 /* Extra links shown only in the phone menu */
 var PHONE_ONLY=[['Contact','/contact-us'],['Support ABTA','/support']];
