@@ -3,7 +3,7 @@
 var AMI='https://ami.abta.africa';
 var TAGLINE='Connecting business, trade and investment across Africa.';
 var EMAIL='abta@abta.africa';
-var PRODUCTS=[['AMI News',AMI+'/'],['CRM',AMI+'/crm/crm.html'],['Mailroom',AMI+'/mailroom.html'],['Dealroom',AMI+'/deal-room.html']];
+var PRODUCTS=[['AMI News',AMI+'/'],['Equities',AMI+'/equities.html'],['CRM',AMI+'/crm/crm.html'],['Mailroom',AMI+'/mailroom.html'],['Dealroom',AMI+'/deal-room.html']];
 var ABTA=[['Membership','/membership'],['Events','/upcoming-events'],['News','/news'],['About and team','/about-us'],['Contact','/contact-us'],['Support ABTA','/support']];
 var SOCIAL=[['LinkedIn','https://www.linkedin.com/company/african-business-trade-association/'],['YouTube','https://www.youtube.com/@abta.africa'],['Flickr','https://www.flickr.com/photos/abtaafrica/'],['Instagram','https://www.instagram.com/abta.africa/']];
 /* Small print under the columns */
