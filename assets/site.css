@@ -259,3 +259,13 @@ details.more{border:0}details.more summary{border-top:1px solid var(--line);bord
 .pt .pv:has(.ph){margin-bottom:-6px}
 .rt.rv{background-image:var(--bg),linear-gradient(135deg,#1A237E,#4a54b8);background-size:cover;background-position:var(--bx,50%) center}
 .rt .play{top:55%}
+
+/* Form errors: summary at the top, message beside each field */
+.err-summary{border:4px solid #8E2F3E;padding:16px 20px;margin:0 0 20px;color:#333;background:#fff}
+.err-summary:focus{outline:3px solid #F4A300;outline-offset:2px}
+.err-summary h2{font-size:1.25rem;margin:0 0 8px;color:#8E2F3E}
+.err-summary ul{margin:0;padding-left:20px}
+.err-summary a{color:#8E2F3E;font-weight:700;text-decoration:underline}
+.err-text{color:#8E2F3E;font-weight:700;margin:0 0 6px}
+input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="true"]{border:2px solid #8E2F3E}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
