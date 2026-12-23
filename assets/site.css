@@ -17,7 +17,7 @@ section{padding:44px 0}
 .alt{background:var(--bg)}
 .dark{background:var(--indigo);color:#fff}.dark h1,.dark h2,.dark h3{color:#fff}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:99}.skip:focus{left:8px;top:8px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #333;outline-offset:3px;box-shadow:0 0 0 3px #fff}
 /* buttons: 48px minimum tap height */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:16px;line-height:1.2;font-family:inherit;text-decoration:none;border:2px solid transparent;cursor:pointer;text-align:center}
 .btn-gold{background:var(--gold);color:#222}.btn-gold:hover{background:#ffb81f}
@@ -168,7 +168,7 @@ details.more{border:0}details.more summary{border-top:1px solid var(--line);bord
 .rt .rc strong{display:block;font-size:17px;line-height:1.3}.rt .rc small{display:block;opacity:.9;font-size:13px;margin-top:2px}
 .rt .play{position:absolute;z-index:1;top:36%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#F4A300}
 .rt .play:before{content:"";position:absolute;left:22px;top:17px;border-left:18px solid #222;border-top:11px solid transparent;border-bottom:11px solid transparent}
-.rt:focus-visible{outline:3px solid #F4A300;outline-offset:2px}
+.rt:focus-visible{outline:3px solid #333;outline-offset:3px;box-shadow:0 0 0 3px #fff}
 @media(max-width:900px){.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:calc(-1*var(--pad,20px));padding-right:20px;-webkit-overflow-scrolling:touch}.rt{flex:0 0 78%;aspect-ratio:4/5;scroll-snap-align:start}}
 .vid{border:0;padding:0;background:#000;border-radius:12px;width:min(960px,94vw);max-width:none}.vid::backdrop{background:rgba(0,0,0,.8)}
 .vid .vf{aspect-ratio:16/9}.vid iframe{width:100%;height:100%;border:0;display:block}
@@ -262,7 +262,7 @@ details.more{border:0}details.more summary{border-top:1px solid var(--line);bord
 
 /* Form errors: summary at the top, message beside each field */
 .err-summary{border:4px solid #8E2F3E;padding:16px 20px;margin:0 0 20px;color:#333;background:#fff}
-.err-summary:focus{outline:3px solid #F4A300;outline-offset:2px}
+.err-summary:focus{outline:3px solid #333;outline-offset:3px}
 .err-summary h2{font-size:1.25rem;margin:0 0 8px;color:#8E2F3E}
 .err-summary ul{margin:0;padding-left:20px}
 .err-summary a{color:#8E2F3E;font-weight:700;text-decoration:underline}
